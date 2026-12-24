@@ -843,6 +843,17 @@
     .product-price .price-new { font-size: 18px; }
     .shop-price .price-old { display: inline; }
     .shop-price .price-new { display: inline; }
+
+/* FAQ — PREGUNTAS FRECUENTES */
+.faq-list{max-width:900px;margin-top:35px;border-top:1px solid #343430}
+.faq-item{border-bottom:1px solid #343430}
+.faq-question{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 4px;border:0;background:transparent;color:#f1eee7;text-align:left;font:inherit;font-size:13px;letter-spacing:.5px;cursor:pointer}
+.faq-question:hover{color:#ed8cbd}
+.faq-symbol{flex:0 0 auto;color:#ed8cbd;font-size:20px;font-weight:400;transition:transform .2s ease}
+.faq-question[aria-expanded="true"] .faq-symbol{transform:rotate(45deg)}
+.faq-answer{max-width:720px;padding:0 35px 22px 4px;color:#aaa69c;font-size:12px;line-height:1.8}
+.faq-answer[hidden]{display:none}
+
 /* FIRST DROP — LAUNCH CAMPAIGN */
 
 .first-drop {
@@ -978,6 +989,7 @@
       <a href="#shop">TIENDA</a>
       <a href="#about">LA MARCA</a>
       <a href="#pedido">PEDIDOS</a>
+      <a href="#faq">FAQ</a>
     </nav>
   </header>
 
@@ -1484,6 +1496,47 @@
     </p>
   </section>
 
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <h2>08 / FAQ — PREGUNTAS FRECUENTES</h2>
+    <p class="section-intro">LO ESENCIAL ANTES DE SOLICITAR TU PRENDA.</p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">¿CÓMO PUEDO HACER UN PEDIDO?<span class="faq-symbol" aria-hidden="true">+</span></button>
+        <div class="faq-answer" id="faq-answer-1" hidden>Elige una prenda, selecciona tu talla y pulsa «Solicitar prenda». Completa el formulario y prepara tu solicitud. Después podrás enviarla por Instagram o correo electrónico. El pedido no queda confirmado hasta que VÆLKR te responda.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">¿LAS PRENDAS ESTÁN PINTADAS A MANO?<span class="faq-symbol" aria-hidden="true">+</span></button>
+        <div class="faq-answer" id="faq-answer-2" hidden>Sí. Las prendas VÆLKR se intervienen a mano. Por eso, cada pieza puede tener pequeñas particularidades propias del proceso artesanal.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">¿PUEDO PEDIR UN DISEÑO PERSONALIZADO?<span class="faq-symbol" aria-hidden="true">+</span></button>
+        <div class="faq-answer" id="faq-answer-3" hidden>Sí. En CUSTOM TEXT puedes proponer una frase de hasta 30 caracteres. En ONE OF ONE puedes contarnos tu idea o compartir una referencia para valorar una pieza individual. La viabilidad y el precio se confirman antes de producirla.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4">¿QUÉ TALLAS HAY DISPONIBLES?<span class="faq-symbol" aria-hidden="true">+</span></button>
+        <div class="faq-answer" id="faq-answer-4" hidden>En la web puedes seleccionar desde XS hasta XXL. Todas las prendas se preparan bajo pedido y la disponibilidad de cada talla se confirma contigo antes de aceptar el pedido.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5">¿CUÁNTO TARDA EN PREPARARSE MI PEDIDO?<span class="faq-symbol" aria-hidden="true">+</span></button>
+        <div class="faq-answer" id="faq-answer-5" hidden>El tiempo depende de la prenda y de la complejidad del diseño. Te indicaremos un plazo estimado y lo confirmaremos contigo antes de empezar a prepararla.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-6">¿CÓMO SE REALIZA EL PAGO?<span class="faq-symbol" aria-hidden="true">+</span></button>
+        <div class="faq-answer" id="faq-answer-6" hidden>La web no procesa pagos. Primero revisaremos tu solicitud y te confirmaremos el precio final y la forma de pago antes de cerrar el pedido. No realices ningún pago hasta recibir esa confirmación.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-7">¿HACÉIS ENVÍOS?<span class="faq-symbol" aria-hidden="true">+</span></button>
+        <div class="faq-answer" id="faq-answer-7" hidden>Los gastos y las opciones de envío se consultan para cada solicitud. Antes de confirmar el pedido te indicaremos si podemos enviarlo a tu zona y cuál sería el coste.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-8">¿PUEDO CAMBIAR O DEVOLVER UNA PRENDA?<span class="faq-symbol" aria-hidden="true">+</span></button>
+        <div class="faq-answer" id="faq-answer-8" hidden>Si tienes una duda sobre cambios o devoluciones, consúltanos antes de confirmar el pedido para que podamos explicarte las condiciones aplicables a tu caso. Esto no limita los derechos que te reconozca la normativa de consumo.</div>
+      </div>
+    </div>
+  </section>
+
   <footer>
     <span>VÆLKR® — WORN DIFFERENT.</span>
 
@@ -1491,6 +1544,7 @@
       <a href="#shop">TIENDA</a>
       <a href="#about">LA MARCA</a>
       <a href="#pedido">PEDIDOS</a>
+      <a href="#faq">FAQ</a>
       <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;">VOLVER ARRIBA ↑</a>
     </nav>
   </footer>
@@ -1617,6 +1671,16 @@
 
       document.getElementById("request-result").classList.add("show");
       document.getElementById("request-result").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    // FAQ — acordeones accesibles
+    document.querySelectorAll(".faq-question").forEach((button) => {
+      button.addEventListener("click", () => {
+        const expanded = button.getAttribute("aria-expanded") === "true";
+        const answer = document.getElementById(button.getAttribute("aria-controls"));
+        button.setAttribute("aria-expanded", String(!expanded));
+        answer.hidden = expanded;
+      });
     });
 
     async function copyRequest() {
