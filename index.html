@@ -796,6 +796,54 @@
 
     .order-notice p + p { margin-top: 10px; }
 
+
+
+    /* FIRST DROP — precios de lanzamiento */
+    .launch-banner {
+      margin: 0 0 28px;
+      padding: 18px 20px;
+      border: 1px solid #ed8cbd;
+      background: rgba(237, 140, 189, .06);
+      color: #f1eee7;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px 20px;
+    }
+    .launch-banner strong {
+      color: #ed8cbd;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+    .launch-banner span {
+      color: #aaa69c;
+      font-size: 11px;
+      line-height: 1.6;
+    }
+    .price-old {
+      color: #77746d;
+      text-decoration: line-through;
+      font-size: .88em;
+      font-weight: 400;
+      margin-right: 7px;
+    }
+    .price-new { color: #ed8cbd; font-weight: 800; }
+    .price-discount {
+      display: inline-block;
+      margin-left: 7px;
+      padding: 4px 6px;
+      border: 1px solid rgba(237,140,189,.55);
+      color: #ed8cbd;
+      font-size: 9px;
+      letter-spacing: 1px;
+      vertical-align: middle;
+    }
+    .product-price .price-old { font-size: 13px; }
+    .product-price .price-new { font-size: 18px; }
+    .shop-price .price-old { display: inline; }
+    .shop-price .price-new { display: inline; }
+
   </style>
 </head>
 
@@ -852,6 +900,11 @@
       CUATRO FORMAS DE LLEVAR VÆLKR. CONFIRMAMOS CADA PEDIDO ANTES DE PRODUCIRLO.
     </p>
 
+    <div class="launch-banner">
+      <strong>FIRST DROP — PRECIOS DE LANZAMIENTO</strong>
+      <span>Precios especiales por tiempo limitado. La disponibilidad y el precio final se confirman antes de producir cada prenda.</span>
+    </div>
+
     <div class="shop-grid">
 
       <a class="shop-card" href="#essentials">
@@ -859,7 +912,7 @@
         <div class="shop-info">
           <h3>VÆLKR ESSENTIALS</h3>
           <p>El nombre de VÆLKR. Nada más.</p>
-          <span class="shop-price">11,90 €</span>
+          <span class="shop-price"><span class="price-old">11,90 €</span><span class="price-new">9,99 €</span><span class="price-discount">−16 %</span></span>
           <span class="shop-label">01 — VER PRENDA</span>
         </div>
       </a>
@@ -869,7 +922,7 @@
         <div class="shop-info">
           <h3>BASIC / TEXT</h3>
           <p>Una frase con carácter. Nada más.</p>
-          <span class="shop-price">12,90 €</span>
+          <span class="shop-price"><span class="price-old">12,90 €</span><span class="price-new">10,99 €</span><span class="price-discount">−15 %</span></span>
           <span class="shop-label">02 — VER PRENDA</span>
         </div>
       </a>
@@ -879,7 +932,7 @@
         <div class="shop-info">
           <h3>CUSTOM TEXT</h3>
           <p>Tu frase, delante o detrás.</p>
-          <span class="shop-price">14,90–17,90 €</span>
+          <span class="shop-price"><span class="price-old">14,90–17,90 €</span><span class="price-new">12,99–14,99 €</span><span class="price-discount">−13–16 %</span></span>
           <span class="shop-label">03 — VER PRENDA</span>
         </div>
       </a>
@@ -889,7 +942,7 @@
         <div class="shop-info">
           <h3>ONE OF ONE</h3>
           <p>Pintada a mano. Creada individualmente.</p>
-          <span class="shop-price">FROM 24,90 €</span>
+          <span class="shop-price"><span class="price-old">24,90–29,90 €</span><span class="price-new">19,99–23,99 €</span><span class="price-discount">−20 %</span></span>
           <span class="shop-label">04 — VER PRENDA</span>
         </div>
       </a>
@@ -904,7 +957,7 @@
     <div class="collection-block" id="essentials">
       <div class="collection-heading">
         <h3>01 — VÆLKR ESSENTIALS</h3>
-        <span>11,90 €</span>
+        <span><span class="price-old">11,90 €</span><span class="price-new">9,99 €</span> <span class="price-discount">−16 %</span></span>
       </div>
 
       <p>El nombre VÆLKR® como firma, pintado en pequeño en la parte delantera.</p>
@@ -917,7 +970,7 @@
         <div class="product-details">
           <p class="product-category">VÆLKR ESSENTIALS — LOGO 001</p>
           <h3>VÆLKR®</h3>
-          <p class="product-price">11,90 €</p>
+          <p class="product-price"><span class="price-old">11,90 €</span><span class="price-new">9,99 €</span><span class="price-discount">−16 %</span></p>
 
           <p class="product-description">
             La firma de VÆLKR, deliberadamente minimalista. Un pequeño logotipo delante para una prenda de diario.
@@ -957,7 +1010,7 @@
 
       <div class="collection-heading">
         <h3>02 — BASIC / TEXT</h3>
-        <span>12,90 €</span>
+        <span><span class="price-old">12,90 €</span><span class="price-new">10,99 €</span> <span class="price-discount">−15 %</span></span>
       </div>
 
       <p>
@@ -979,7 +1032,7 @@
           </p>
 
           <h3>FUCK OFF.</h3>
-          <p class="product-price">12,90 €</p>
+          <p class="product-price"><span class="price-old">12,90 €</span><span class="price-new">10,99 €</span><span class="price-discount">−15 %</span></p>
 
           <p class="product-description">
             Una frase con carácter, diseñada por VÆLKR y pintada a mano.
@@ -1029,7 +1082,7 @@
     <div class="collection-block" id="customtext">
       <div class="collection-heading">
         <h3>03 — CUSTOM TEXT</h3>
-        <span>14,90–17,90 €</span>
+        <span><span class="price-old">14,90–17,90 €</span><span class="price-new">12,99–14,99 €</span> <span class="price-discount">−13–16 %</span></span>
       </div>
 
       <p>Tu propia frase, pintada delante o detrás. El precio final depende del tamaño y la complejidad.</p>
@@ -1042,7 +1095,7 @@
         <div class="product-details">
           <p class="product-category">VÆLKR — CUSTOM TEXT</p>
           <h3>YOUR TEXT.</h3>
-          <p class="product-price">14,90–17,90 €</p>
+          <p class="product-price"><span class="price-old">14,90–17,90 €</span><span class="price-new">12,99–14,99 €</span><span class="price-discount">−13–16 %</span></p>
 
           <p class="product-description">
             Tus palabras convertidas en una prenda VÆLKR. Elige la frase, la ubicación y la talla; el precio final depende de las letras y del trabajo necesario.
@@ -1092,7 +1145,7 @@
     <div class="collection-block" id="oneofone">
       <div class="collection-heading">
         <h3>04 — ONE OF ONE</h3>
-        <span>24,90–29,90 €</span>
+        <span><span class="price-old">24,90–29,90 €</span><span class="price-new">19,99–23,99 €</span> <span class="price-discount">−20 %</span></span>
       </div>
 
       <p>
@@ -1124,7 +1177,7 @@
       <button class="add-button" type="button" onclick="prepareRequest('ONE OF ONE — custom hand-painted', 24.90, 'oneofone-size'); document.getElementById('request-notes').placeholder = 'Describe tu idea, colores, estilo o adjunta la referencia cuando contactes…';">
         PEDIR MI DISEÑO PERSONALIZADO
       </button>
-      <p class="product-note">DESDE 24,90 € · CADA IDEA SE VALORA INDIVIDUALMENTE.</p>
+      <p class="product-note">DESDE 19,99 € EN LANZAMIENTO · CADA IDEA SE VALORA INDIVIDUALMENTE.</p>
     </div>
 
   </section>
@@ -1135,7 +1188,7 @@
     <h2>05 / SOLICITA TU PRENDA</h2>
 
     <p class="section-intro">
-      Elige la prenda y la talla. Puedes solicitar tallas XS–XXL; confirmaremos la disponibilidad, los detalles finales y los gastos de envío antes de cerrar el pedido. Esta web no acepta pagos.
+      Elige la prenda y la talla. Los precios FIRST DROP son promocionales y orientativos; confirmaremos la disponibilidad, el precio final y los gastos de envío antes de cerrar el pedido. Esta web no acepta pagos.
     </p>
 
     <div class="order-notice">
@@ -1160,10 +1213,10 @@
         <label for="request-product">PRENDA</label>
         <select id="request-product" name="product" required>
           <option value="">Elige una prenda</option>
-          <option value="VÆLKR ESSENTIALS — LOGO 001">01 — VÆLKR ESSENTIALS — 11,90 €</option>
-          <option value="FUCK OFF.">02 — BASIC / TEXT — 12,90 €</option>
-          <option value="YOUR TEXT. — CUSTOM">03 — CUSTOM TEXT — 14,90–17,90 €</option>
-          <option value="ONE OF ONE — custom hand-painted">04 — ONE OF ONE — DESDE 24,90 €</option>
+          <option value="VÆLKR ESSENTIALS — LOGO 001">01 — VÆLKR ESSENTIALS — 9,99 € (antes 11,90 €)</option>
+          <option value="FUCK OFF.">02 — BASIC / TEXT — 10,99 € (antes 12,90 €)</option>
+          <option value="YOUR TEXT. — CUSTOM">03 — CUSTOM TEXT — 12,99–14,99 € (antes 14,90–17,90 €)</option>
+          <option value="ONE OF ONE — custom hand-painted">04 — ONE OF ONE — 19,99–23,99 € (antes 24,90–29,90 €)</option>
         </select>
       </div>
 
@@ -1313,6 +1366,14 @@
     const INSTAGRAM_URL = "https://www.instagram.com/vaelkrr_/";
     const CONTACT_EMAIL = "vaelkrr@gmail.com";
 
+    // Precios FIRST DROP: se mantienen intactos los precios habituales.
+    const LAUNCH_PRICES = {
+      "VÆLKR ESSENTIALS — LOGO 001": { regular: "11,90 €", launch: "9,99 €" },
+      "FUCK OFF.": { regular: "12,90 €", launch: "10,99 €" },
+      "YOUR TEXT. — CUSTOM": { regular: "14,90–17,90 €", launch: "12,99–14,99 €" },
+      "ONE OF ONE — custom hand-painted": { regular: "24,90–29,90 €", launch: "19,99–23,99 €" }
+    };
+
     document.getElementById("instagram-link").href = INSTAGRAM_URL;
     document.getElementById("email-link").href = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(CONTACT_EMAIL);
 
@@ -1391,6 +1452,9 @@
         `Contacto: ${contact}`,
         `Prenda: ${product}`,
         `Talla: ${size}`,
+        LAUNCH_PRICES[product] ? `Precio habitual: ${LAUNCH_PRICES[product].regular}` : "",
+        LAUNCH_PRICES[product] ? `Precio FIRST DROP: ${LAUNCH_PRICES[product].launch}` : "",
+        "Precio y disponibilidad sujetos a confirmación antes de producir la prenda.",
         phrase ? `Frase personalizada: ${phrase}` : "",
         product === "YOUR TEXT. — CUSTOM" ? `Ubicación: ${document.getElementById("request-placement").value}` : "",
         `Disponibilidad: ${stockLine}`,
