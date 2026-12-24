@@ -843,7 +843,129 @@
     .product-price .price-new { font-size: 18px; }
     .shop-price .price-old { display: inline; }
     .shop-price .price-new { display: inline; }
+/* FIRST DROP — LAUNCH CAMPAIGN */
 
+.first-drop {
+  position: relative;
+  overflow: hidden;
+  margin: 35px 0;
+  padding: 32px;
+  background:
+    radial-gradient(ellipse at 85% 50%, #30212a 0%, transparent 48%),
+    #151412;
+  border: 1px solid #49413f;
+}
+
+.first-drop-top,
+.first-drop-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #aaa69c;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.first-drop-content {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 25px;
+  padding: 55px 0;
+}
+
+.first-drop-eyebrow {
+  color: #ed8cbd;
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.first-drop h3 {
+  font-size: clamp(48px, 9vw, 100px);
+  line-height: .85;
+  letter-spacing: -7px;
+  font-weight: 900;
+}
+
+.first-drop h3 span {
+  display: block;
+  color: transparent;
+  -webkit-text-stroke: 1px #ed8cbd;
+}
+
+.first-drop-description {
+  max-width: 430px;
+  color: #aaa69c;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 25px 0;
+}
+
+.first-drop-button {
+  display: inline-block;
+  padding: 15px 20px;
+  background: #ed8cbd;
+  color: #10100f;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  transition: .25s ease;
+}
+
+.first-drop-button:hover {
+  background: #f1eee7;
+  transform: translateY(-3px);
+}
+
+.first-drop-side {
+  text-align: right;
+  font-size: clamp(20px, 3vw, 35px);
+  font-weight: 900;
+  letter-spacing: -1px;
+  line-height: 1.15;
+}
+
+.first-drop-side strong {
+  display: block;
+  color: #ed8cbd;
+}
+
+.first-drop-side small {
+  display: block;
+  margin-top: 20px;
+  color: #77746d;
+  font-size: 9px;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+.first-drop-bottom {
+  padding-top: 18px;
+  border-top: 1px solid #49413f;
+}
+
+@media (max-width: 600px) {
+  .first-drop {
+    padding: 22px;
+  }
+
+  .first-drop-content {
+    grid-template-columns: 1fr;
+    padding: 40px 0;
+  }
+
+  .first-drop-side {
+    text-align: left;
+    font-size: 25px;
+  }
+
+  .first-drop h3 {
+    letter-spacing: -4px;
+  }
+}
   </style>
 </head>
 
