@@ -986,6 +986,10 @@
   h1 .outline {
     color: transparent;
     -webkit-text-fill-color: transparent;
+    /* En móvil usamos un peso más ligero: evita el doble contorno visual
+       que produce el trazo al dibujarse sobre letras demasiado gruesas. */
+    font-weight: 500;
+    letter-spacing: -0.035em;
     -webkit-text-stroke: 1px #C9BBA5;
     paint-order: stroke fill;
   }
